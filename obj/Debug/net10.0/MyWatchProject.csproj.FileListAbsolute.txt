@@ -1,0 +1,14 @@
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.AssemblyInfoInputs.cache
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.AssemblyInfo.cs
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.csproj.CoreCompileInputs.cache
+C:\DEV\C#\Timer\MyWatchProject\bin\Debug\net10.0\MyWatchProject.exe
+C:\DEV\C#\Timer\MyWatchProject\bin\Debug\net10.0\MyWatchProject.deps.json
+C:\DEV\C#\Timer\MyWatchProject\bin\Debug\net10.0\MyWatchProject.runtimeconfig.json
+C:\DEV\C#\Timer\MyWatchProject\bin\Debug\net10.0\MyWatchProject.dll
+C:\DEV\C#\Timer\MyWatchProject\bin\Debug\net10.0\MyWatchProject.pdb
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.dll
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\refint\MyWatchProject.dll
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.pdb
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\MyWatchProject.genruntimeconfig.cache
+C:\DEV\C#\Timer\MyWatchProject\obj\Debug\net10.0\ref\MyWatchProject.dll
